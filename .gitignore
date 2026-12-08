@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Entornos
+.env
+.venv
+env/
+venv/
+
+# Datos (Opcional: no subir datos pesados o sensibles)
+# data/*.csv
